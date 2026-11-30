@@ -125,6 +125,7 @@ This is an ongoing collection of tools and resources, gathered for research thro
     - [HIFIS - Education & Training](https://www.hifis.net/services/software/training/)
     - [Training courses at JSC](https://www.fz-juelich.de/en/jsc/education/training-courses)
     - [ENCCS - Lesson Library](https://enccs.github.io/lessons/)
+    - [LRZ - Education and Training](https://app1.edoobox.com/en/LRZ)
 
 ## Communities
 - Open Science & Open Research
