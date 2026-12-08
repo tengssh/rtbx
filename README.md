@@ -116,17 +116,20 @@ This is an ongoing collection of tools and resources, gathered for research thro
     - [UNIVERSE-HPC training materials](https://www.universe-hpc.ac.uk/resources/training-material/)
     - [CodeRefinery lessons](https://coderefinery.org/lessons/)
     - [ARCHER2 Online Training](https://www.archer2.ac.uk/training/online/)
+    - [DiRAC Training Academy](https://training-academy.dirac.ac.uk/course/index.php)
+    - [Research Software Engineering Course](https://github.com/alan-turing-institute/rse-course)
     - [Digital Research Academy](https://digital-research.academy/)
     - [HPC in Europe Portal - Training](https://hpc-portal.eu/training)
     - [HLRS - Expert Training in High-Performance Computing](https://www.hlrs.de/training/hpc-training)
-    - [Open Hackathons - Technical Resources](https://www.openhackathons.org/s/technical-resources)
     - [NHR - Events & Trainings](https://www.nhr-verein.de/events-trainings/)
+    - [Open Hackathons - Technical Resources](https://www.openhackathons.org/s/technical-resources)
     - [AI:AT - Trainings & Webinars](https://ai-at.eu/trainings/)
     - [Sweden AI Factory - Training and upskilling](https://swedenaifactory.se/all-services/training-and-upskilling/)
     - [HIFIS - Education & Training](https://www.hifis.net/services/software/training/)
     - [Training courses at JSC](https://www.fz-juelich.de/en/jsc/education/training-courses)
     - [ENCCS - Lesson Library](https://enccs.github.io/lessons/)
     - [LRZ - Education and Training](https://app1.edoobox.com/en/LRZ)
+    - [VSC Training](https://www.vscentrum.be/vsctraining)
 
 ## Communities
 - Open Science & Open Research
