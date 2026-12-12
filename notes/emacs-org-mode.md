@@ -38,6 +38,7 @@
             - `*Message*`: check all buffer messages (`q`: leave buffer)
             - `*scratch*`: Lisp Interaction Buffers (`C-j`: evaluate Elisp expressions)
         - `C-x s`: save buffer
+        - `C-x $`: (un)set selective-display to hide lines with $n$ columns of indentation (e.g., `4 C-x $` for 4 indentations)
         - `C-SPC`: set the marker
         - `M-w`: copy
         - `C-w`: cut
