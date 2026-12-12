@@ -48,6 +48,7 @@
             - +`v`: describe variables
             - +`f`: describe functions
             - +`o`: open documentation
+        - `C-M-n`/`C-M-p`/`C-M-u`/`C-M-d`: move forward/backward/up/down in parenthesis structrue
         - `M-!`: shell command
         - `M-:`: eval command
         - `M-x`: execute commands (with Tab completion)
