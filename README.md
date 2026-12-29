@@ -86,6 +86,7 @@ This is an ongoing collection of tools and resources, gathered for research thro
     - [Open Research Europe](https://ore.eu/)
     - [ArXiv](https://arxiv.org/)
     - [HAL](https://hal.science/)
+    - [F1000Research](https://f1000research.com/)
     - [Protocols.io](https://www.protocols.io/)
     - [Huggingface](https://huggingface.co/)
     - [Internet Archive](https://archive.org/)
